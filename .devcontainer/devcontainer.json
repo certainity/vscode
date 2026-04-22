@@ -1,0 +1,15 @@
+{
+    "name": "Codex Workspace",
+    "image": "://microsoft.com",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "openai.chatgpt"
+            ],
+            "settings": {
+                "codex.reasoningEffort": "Medium",
+                "codex.approvalMode": "Chat"
+            }
+        }
+    }
+}
